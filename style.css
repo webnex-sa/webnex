@@ -1,4 +1,4 @@
-* {
+{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -22,14 +22,36 @@ header {
     position: relative;
 }
 
-.logo {
-    font-size: 30px;
+/* شعار WEBNEX */
+header .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 28px;
     font-weight: bold;
+    text-decoration: none;
+    color: #ffffff;
     direction: ltr;
 }
 
-.logo span {
+header .logo img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 0 2px rgba(41, 149, 255, 0.45);
+    display: block;
+    flex-shrink: 0;
+}
+
+header .logo span {
+    line-height: 1;
+    color: #ffffff;
+}
+
+header .logo span b {
     color: #2995ff;
+    font-weight: bold;
 }
 
 nav {
@@ -282,6 +304,124 @@ form textarea:focus {
     border-color: #2995ff;
 }
 
+/* نموذج التواصل */
+.jarir-style-form {
+    margin-top: 24px;
+    direction: rtl;
+}
+
+.jarir-style-form .field-group {
+    margin-bottom: 12px;
+}
+
+.jarir-style-form input,
+.jarir-style-form select,
+.jarir-style-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.72);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.jarir-style-form input::placeholder,
+.jarir-style-form textarea::placeholder {
+    color: #cbd5e1;
+}
+
+.phone-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.country-code {
+    padding: 12px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 6px;
+    background: rgba(30, 58, 138, 0.55);
+    color: #ffffff;
+    font-weight: 600;
+    direction: ltr;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.btn-send {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-send:hover {
+    background: #3b82f6;
+}
+
+.btn-reset {
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 6px;
+    background: transparent;
+    color: #e2e8f0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-reset:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.contact-details-box {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    color: #e2e8f0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.contact-details-box h3 {
+    margin: 0 0 8px;
+    color: #ffffff;
+}
+
+.contact-details-box p {
+    margin: 4px 0;
+}
+
+.contact-details-box a {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.contact-details-box a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+.contact-details-box a[href*="wa.me"] {
+    color: #4ade80;
+}
+
+.contact-details-box a[href*="wa.me"]:hover {
+    color: #86efac;
+}
+
 /* الفوتر */
 footer {
     text-align: center;
@@ -291,10 +431,15 @@ footer {
     border-top: 1px solid #162542;
 }
 
-/* الجوال */
+/* الجوال (لازم يكون في آخر الملف) */
 @media (max-width: 768px) {
     .menu-btn {
         display: block;
+    }
+
+    header {
+        flex-wrap: wrap;
+        padding: 18px 6%;
     }
 
     nav {
@@ -308,13 +453,8 @@ footer {
         border: 1px solid #263d60;
     }
 
-    nav.show {
+    nav.active {
         display: flex;
-    }
-
-    header {
-        flex-wrap: wrap;
-        padding: 18px 6%;
     }
 }
 
@@ -339,198 +479,4 @@ footer {
     .projects {
         grid-template-columns: 1fr;
     }
-}
-/* تنسيق شعار WEBNEX بجانب النص */
-header .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 28px;
-    font-weight: bold;
-    text-decoration: none;
-    color: #ffffff;
-    direction: ltr;
-}
-
-header .logo img {
-    height: 36px;
-    width: auto;
-    border-radius: 6px;
-    display: block;
-    flex-shrink: 0;
-}
-
-header .logo span {
-    line-height: 1;
-}
-
-header .logo span b {
-    color: #2995ff;
-    font-weight: bold;
-}
-/* شكل أيقونة دائرية بارزة مثل أسلوب جرير */
-header .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 28px;
-    font-weight: bold;
-    text-decoration: none;
-    color: #ffffff;
-    direction: ltr;
-}
-
-header .logo img {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 0 2px rgba(41, 149, 255, 0.45);
-    display: block;
-    flex-shrink: 0;
-}
-
-header .logo span {
-    line-height: 1;
-	color: #ffffff !important;
-}
-
-header .logo span b {
-    color: #2995ff;
-    font-weight: bold;
-}
-.jarir-style-form {
-  margin-top: 24px;
-  direction: rtl;
-}
-
-.jarir-style-form .field-group {
-  margin-bottom: 12px;
-}
-
-.jarir-style-form input,
-.jarir-style-form select,
-.jarir-style-form textarea {
-  width: 100%;
-  padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 6px;
-  background: rgba(15, 23, 42, 0.72);
-  color: #ffffff;
-  font-family: inherit;
-  font-size: 14px;
-  box-sizing: border-box;
-}
-
-.jarir-style-form input::placeholder,
-.jarir-style-form textarea::placeholder {
-  color: #cbd5e1;
-}
-
-.phone-group {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.country-code {
-  padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 6px;
-  background: rgba(30, 58, 138, 0.55);
-  color: #ffffff;
-  font-weight: 600;
-  direction: ltr;
-}
-
-.form-actions {
-  display: flex;
-  justify-content: flex-start;
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.btn-send {
-  padding: 10px 24px;
-  border: none;
-  border-radius: 6px;
-  background: #2563eb;
-  color: #ffffff;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.btn-send:hover {
-  background: #3b82f6;
-}
-
-.btn-reset {
-  padding: 10px 18px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 6px;
-  background: transparent;
-  color: #e2e8f0;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.btn-reset:hover {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.contact-details-box {
-  margin-top: 24px;
-  padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  color: #e2e8f0;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.contact-details-box h3 {
-  margin: 0 0 8px;
-  color: #ffffff;
-}
-
-.contact-details-box p {
-  margin: 4px 0;
-}
-.contact-details-box a {
-  color: #60a5fa;
-  text-decoration: none;
-  font-weight: 600;
-  transition: color 0.2s ease, opacity 0.2s ease;
-}
-
-.contact-details-box a:hover {
-  color: #93c5fd;
-  text-decoration: underline;
-}
-
-.contact-details-box a[href*="wa.me"] {
-  color: #4ade80;
-}
-
-.contact-details-box a[href*="wa.me"]:hover {
-  color: #86efac;
-}
-.menu-btn {
-  display: none;
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-@media (max-width: 768px) {
-  .menu-btn { display: block; }
-
-  #mainMenu {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-  }
-
-  #mainMenu.active { display: flex; }
 }
