@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEBNEX | ويب نكس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+  <a href="index.html" class="logo">
+    <span>WEB<b>NEX</b></span>
+    <img src="logown.png" alt="WEBNEX">
+  </a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <nav id="mainMenu">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="services.html">خدماتنا</a>
+    <a href="portfolio.html">أعمالنا</a>
+    <a href="request.html">طلب خدمة</a>
+    <a href="support.html">الدعم الفني</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+  <section class="hero">
+    <h1>نبني <span>حضورك الرقمي</span></h1>
+    <p>حلول تقنية متكاملة لتطوير أعمالك على الإنترنت</p>
+    <button class="button" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+      اكتشف خدماتنا
+    </button>
+  </section>
+
+  <section class="services" id="services">
+    <h2>خدماتنا</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>تصميم المواقع</h3>
+        <p>نصمم مواقع إلكترونية احترافية.</p>
+      </div>
+
+      <div class="card">
+        <h3>المتاجر الإلكترونية</h3>
+        <p>نبني متجرك الإلكتروني من البداية.</p>
+      </div>
+
+      <div class="card">
+        <h3>صيانة المواقع</h3>
+        <p>نتابع موقعك ونعالج مشكلاته التقنية.</p>
+      </div>
+
+      <div class="card">
+        <h3>الدعم الفني</h3>
+        <p>نساعدك في حل مشكلاتك التقنية.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    WEBNEX © 2026 - جميع الحقوق محفوظة
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
