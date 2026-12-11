@@ -514,3 +514,23 @@ header .logo span b {
 .contact-details-box a[href*="wa.me"]:hover {
   color: #86efac;
 }
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-btn { display: block; }
+
+  #mainMenu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #mainMenu.active { display: flex; }
+}
